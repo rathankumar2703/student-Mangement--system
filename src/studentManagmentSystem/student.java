@@ -69,9 +69,7 @@ public class student {
 
             }
         }
-        studentDetails st=new studentDetails(191,"rathan","cse","MGIT");
 
-        System.out.println(st);
 
     }
     public static void printmenu(){
