@@ -69,7 +69,6 @@ public class student {
 
             }
         }
-
     }
     public static void printmenu(){
         System.out.println("Student management system ");
